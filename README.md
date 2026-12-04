@@ -18,9 +18,9 @@
 
 <p align="center">
   <img
-    src="https://clopimiuehzfdznvqprx.supabase.co/functions/v1/gerar-painel?v=4"
+    src="https://clopimiuehzfdznvqprx.supabase.co/functions/v1/gerar-analytics-combinado"
     width="900"
-    alt="Painel de Estatísticas"
+    alt="Acessos ao perfil e repositorios mais visitados"
   />
 </p>
   
