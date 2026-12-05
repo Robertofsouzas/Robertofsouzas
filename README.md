@@ -18,7 +18,7 @@
 
 <p align="center">
   <img
-    src="https://clopimiuehzfdznvqprx.supabase.co/functions/v1/gerar-analytics-combinado"
+    src="https://clopimiuehzfdznvqprx.supabase.co/functions/v1/gerar-analytics-combinado?v=5"
     width="900"
     alt="Acessos ao perfil e repositorios mais visitados"
   />
